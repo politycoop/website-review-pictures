@@ -1,0 +1,1 @@
+var e=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;function t(t,n,r=`This answer is needed.`){let i=n.trim();if(!i)return(t.kind===`select`?t.optional:!t.required)?void 0:r;if(t.kind!==`select`&&i.length>t.maxLength)return`Please keep this to ${t.maxLength} characters or fewer.`;if(t.kind===`email`&&!e.test(i))return`Please check the email address.`}export{t};
